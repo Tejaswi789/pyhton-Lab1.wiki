@@ -21,4 +21,8 @@ When we enter deposit amount/withdraw amount in the console it will ask if we wi
 
 ### SCREENSHOTS:
 
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/transactionlog.JPG)
+
+### CODE EXPLAINATION:
+
 
