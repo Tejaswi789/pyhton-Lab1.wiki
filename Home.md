@@ -31,27 +31,67 @@ When we enter deposit amount/withdraw amount in the console it will ask if we wi
 ### INTRODUCTION:
 Converting tuples to dictionary (i.e. assigining multiple values to one key) 
 
-###SCREENSHOTS:
+### SCREENSHOTS:
 ![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/tuplecode.jpeg)
 
-###OUTPUTS:
+### OUTPUTS:
 
 ![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/tupleoutput.jpeg)
 
-###3.
+### 3.
 
-###INTRODUCTION:
+### INTRODUCTION:
 
 Displaying a list of students who are attending class both "Python" and another list of students who are attending class "Web Application" and not attending both classes
 
-###SCREENSHOTS:
+### SCREENSHOTS:
 ![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/studentlistcode.jpeg)
 
 ### OUTPUTS:
 ![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/studentlistoutput.jpeg)
 
+### 4.
+
+### INTRODUCTION:
+Displaying longest substring without repeating characters along with the length.
+
+### SCREENSHOTS
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/repeatedstringcode.jpeg)
+
+### OUTPUT
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/repeatedstringoutput.jpeg)
 
 
+### 5.
 
+### INTRODUCTION
+ creating  management systems.Airline Booking Reservation System 
 
+### SCREENSHOTS
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/flightcode1.jpeg)
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/flightcode2.jpeg)
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/flightcode3.jpeg)
+
+### OUTPUTS
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/flightoutput.jpeg)
+
+### 6.
+
+### INTRODUCTION:
+
+ downloading  a webpage contains a table using Request library, to parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file
+
+### SCREENSHOTS:
+
+![]( https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/findingtitlescode.jpeg)
+
+### OUTPUTS:
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/findingtitlesoutput.jpeg)
 
