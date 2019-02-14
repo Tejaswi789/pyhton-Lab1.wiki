@@ -21,8 +21,37 @@ When we enter deposit amount/withdraw amount in the console it will ask if we wi
 
 ### SCREENSHOTS:
 
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/transactionlogcode.PNG)
+
+### CODE OUTPUTS
+
 ![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/transactionlog.JPG)
 
-### CODE EXPLAINATION:
+### 2.
+### INTRODUCTION:
+Converting tuples to dictionary (i.e. assigining multiple values to one key) 
+
+###SCREENSHOTS:
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/tuplecode.jpeg)
+
+###OUTPUTS:
+
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/tupleoutput.jpeg)
+
+###3.
+
+###INTRODUCTION:
+
+Displaying a list of students who are attending class both "Python" and another list of students who are attending class "Web Application" and not attending both classes
+
+###SCREENSHOTS:
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/studentlistcode.jpeg)
+
+### OUTPUTS:
+![](https://github.com/Tejaswi789/pyhton-Lab1/blob/master/images/studentlistoutput.jpeg)
+
+
+
+
 
 
